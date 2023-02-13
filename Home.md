@@ -1,4 +1,4 @@
-# Welcome to the web-analytics-tool wiki!
+# Welcome to the Web Analytics Tool wiki!
 
 This tool was created to provide numeric score for each survey user based on anonymous users submissions. This score is indicative of the risk factor assessment analysis of each respondent that is calculated based on 4 other sub-scales. 
 
