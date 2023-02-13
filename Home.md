@@ -10,7 +10,7 @@ No personal data is collected for any survey respondent and individual responses
 
 1. Word Press (5.X)
 2. Gravity Forms premium plugin
-3. Visualizer Charts premium plugin
+3. Visualizer Charts premium plugin (Google Visualization API)
 4. Member Press and Members premium plugins
 5. Custom coded Astra child Theme
 6. Many other plugins
