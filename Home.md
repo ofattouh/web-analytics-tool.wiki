@@ -1,4 +1,4 @@
-# Welcome to the Web Analytics Tool wiki!
+# Welcome to the Web Analytics Tool Wiki Page
 
 This tool was created to provide numeric Total score for each survey organization respondents based on users submissions. This score is indicative of the risk assessment analysis for Psychological and Stress Factors affecting each survey respondent and is calculated based on 4 other sub-scales where each sub scale findings are also represented individually. 
 
