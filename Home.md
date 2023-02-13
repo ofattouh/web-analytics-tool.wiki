@@ -1,6 +1,8 @@
 # Welcome to the Web Analytics Tool Wiki Page
 
-This tool was created to provide numeric Total score for each survey organization respondents based on users submissions. This score is indicative of the risk assessment analysis for Psychological and Stress Factors affecting each survey respondent and is calculated based on 4 other sub-scales where each sub scale findings are also represented individually. 
+This tool was created to provide numeric Total score for each survey organization respondents based on users submissions. 
+
+This score is indicative of the risk assessment analysis for Psychological and Stress Factors affecting each survey respondent and is calculated based on 4 other sub-scales where each sub scale findings are also represented individually. 
 
 All scores, answers and Findings are presented on dynamically created `HTML` page along with custom coded downloadable `PDF` File that represents all findings and only shown after each surrey submission. Each survey can be ONLY taken once and each survey respondent has to sign-up first by visiting a survey invitation link sent to the organization moderator that has this custom coded user role access. Any user can save his/her answers and continue the survey by visiting web link `(API token)` which used to identify this survey entry and allow this user to continue where he/she left off.
 
