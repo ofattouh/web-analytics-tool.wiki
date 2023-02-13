@@ -14,5 +14,6 @@ No personal data is collected for any survey respondent and individual responses
 2. Gravity Forms premium plugin
 3. Visualizer Charts premium plugin (Google Visualization API)
 4. Member Press and Members premium plugins
-5. Custom coded Astra child Theme
+5. Astra premium Theme
+5. Astra Child Theme (Custom coded)
 6. Many other plugins
